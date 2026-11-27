@@ -1,4 +1,4 @@
-# Hi, I'm Samyuktha 👋
+# Hi, I'm Samyuktha 
 
 **Industrial Engineering | Data Analytics | Machine Learning | Operations Research | Finance**
 
